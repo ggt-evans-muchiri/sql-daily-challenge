@@ -4,6 +4,12 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 01-12-2026
+
+| #   | Name                                     | Challenge                                                                                         | Solution                                                                                         | Difficulty | Status    |
+| --- | ---------------------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ---------- | --------- |
+| 83  | Managers with at Least 5 Direct Reports | [LeetCode](https://leetcode.com/problems/managers-with-at-least-5-direct-reports/)                | [Solution](01-12-2026/1-Managers-with-at-least-5-direct-reports%5BMEDIUM%5D.md)                 | Medium     | Completed |
+
 ### 20-11-2026
 
 | #   | Name               | Challenge                                                       | Solution                                                                    | Difficulty | Status    |
