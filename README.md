@@ -4,6 +4,12 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 03-12-2026
+
+| #   | Name             | Challenge                                                                                              | Solution                                                                                     | Difficulty | Status    |
+| --- | ---------------- | ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------- | --------- |
+| 84  | Confirmation Rate | [LeetCode](https://leetcode.com/problems/confirmation-rate/?envType=study-plan-v2&envId=top-sql-50) | [Solution](03-12-2026/1-Confirmation-rate%5BMEDIUM%5D.md)                                    | Medium     | Completed |
+
 ### 01-12-2026
 
 | #   | Name                                     | Challenge                                                                                         | Solution                                                                                         | Difficulty | Status    |
