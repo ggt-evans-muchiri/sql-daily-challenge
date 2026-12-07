@@ -4,6 +4,13 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 07-12-2026
+
+| #   | Name                       | Challenge                                                                                                    | Solution                                                           | Difficulty | Status    |
+| --- | -------------------------- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------ | ---------- | --------- |
+| 85  | Monthly Transactions I     | [LeetCode](https://leetcode.com/problems/monthly-transactions-i/?envType=study-plan-v2&envId=top-sql-50)     | [Solution](07-12-2026/1-Monthly-transactions-i%5BMEDIUM%5D.md)     | Medium     | Completed |
+| 86  | Immediate Food Delivery II | [LeetCode](https://leetcode.com/problems/immediate-food-delivery-ii/?envType=study-plan-v2&envId=top-sql-50) | [Solution](07-12-2026/2-Immediate-food-delivery-ii%5BMEDIUM%5D.md) | Medium     | Completed |
+
 ### 03-12-2026
 
 | #   | Name             | Challenge                                                                                              | Solution                                                                                     | Difficulty | Status    |
