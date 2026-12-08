@@ -4,6 +4,13 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 08-12-2026
+
+| #   | Name                              | Challenge                                                                           | Solution                                                                  | Difficulty | Status    |
+| --- | --------------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ---------- | --------- |
+| 87  | Product Sales Analysis III        | [LeetCode](https://leetcode.com/problems/product-sales-analysis-iii/)               | [Solution](08-12-2026/1-Product-sales-analysis-iii%5BMEDIUM%5D.md)        | Medium     | Completed |
+| 88  | Customers Who Bought All Products | [LeetCode](https://leetcode.com/problems/customers-who-bought-all-products/)        | [Solution](08-12-2026/2-Customers-who-bought-all-products%5BMEDIUM%5D.md) | Medium     | Completed |
+
 ### 07-12-2026
 
 | #   | Name                       | Challenge                                                                                                    | Solution                                                           | Difficulty | Status    |
