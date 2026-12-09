@@ -4,6 +4,14 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 09-12-2026
+
+| #   | Name                          | Challenge                                                                                                       | Solution                                                              | Difficulty | Status    |
+| --- | ----------------------------- | --------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ---------- | --------- |
+| 89  | Consecutive Numbers           | [LeetCode](https://leetcode.com/problems/consecutive-numbers/?envType=study-plan-v2&envId=top-sql-50)           | [Solution](09-12-2026/1-Consecutive-numbers%5BMEDIUM%5D.md)           | Medium     | Completed |
+| 90  | Last Person to Fit in the Bus | [LeetCode](https://leetcode.com/problems/last-person-to-fit-in-the-bus/?envType=study-plan-v2&envId=top-sql-50) | [Solution](09-12-2026/2-Last-person-to-fit-in-the-bus%5BMEDIUM%5D.md) | Medium     | Completed |
+| 91  | Investments in 2016           | [LeetCode](https://leetcode.com/problems/investments-in-2016/)                                                  | [Solution](09-12-2026/3-Investments-in-2016%5BMEDIUM%5D.md)           | Medium     | Completed |
+
 ### 08-12-2026
 
 | #   | Name                              | Challenge                                                                           | Solution                                                                  | Difficulty | Status    |
