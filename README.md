@@ -4,6 +4,12 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 10-12-2026
+
+| #   | Name                  | Challenge                                                          | Solution                                                      | Difficulty | Status    |
+| --- | --------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------- | ---------- | --------- |
+| 92  | Second Highest Salary | [LeetCode](https://leetcode.com/problems/second-highest-salary)    | [Solution](10-12-2026/1-Second-highest-salary%5BMEDIUM%5D.md) | Medium     | Completed |
+
 ### 09-12-2026
 
 | #   | Name                          | Challenge                                                                                                       | Solution                                                              | Difficulty | Status    |
