@@ -4,6 +4,12 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 14-12-2026
+
+| #   | Name                                                   | Challenge                                                                                         | Solution                                                                                     | Difficulty | Status    |
+| --- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ---------- | --------- |
+| 93  | Customer Who Visited but Did Not Make Any Transactions | [LeetCode](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/) | [Solution](14-12-2026/1-Customer-who-visited-but-did-not-make-any-transactions%5BEASY%5D.md) | Easy       | Completed |
+
 ### 10-12-2026
 
 | #   | Name                  | Challenge                                                          | Solution                                                      | Difficulty | Status    |
