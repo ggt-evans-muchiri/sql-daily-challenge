@@ -4,6 +4,13 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 15-12-2026
+
+| #   | Name                                             | Challenge                                                                                   | Solution                                                                               | Difficulty | Status    |
+| --- | ------------------------------------------------ | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ---------- | --------- |
+| 94  | Number of Unique Subjects Taught by Each Teacher | [LeetCode](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | [Solution](15-12-2026/1-Number-of-unique-subjects-taught-by-each-teacher%5BEASY%5D.md) | Easy       | Completed |
+| 95  | Investments in 2016                              | [LeetCode](https://leetcode.com/problems/investments-in-2016/)                              | [Solution](15-12-2026/2-Investments-in-2016%5BMEDIUM%5D.md)                            | Medium     | Completed |
+
 ### 14-12-2026
 
 | #   | Name                                                   | Challenge                                                                                         | Solution                                                                                     | Difficulty | Status    |
