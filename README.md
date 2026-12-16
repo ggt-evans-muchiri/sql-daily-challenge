@@ -4,6 +4,12 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 16-12-2026
+
+| #   | Name                                         | Challenge                                                                                  | Solution                                                                                | Difficulty | Status    |
+| --- | -------------------------------------------- | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | ---------- | --------- |
+| 96  | Friend Requests II: Who Has the Most Friends | [LeetCode](https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/)     | [Solution](16-12-2026/1-Friend-requests-ii-who-has-the-most-friends%5BMEDIUM%5D.md)     | Medium     | Completed |
+
 ### 15-12-2026
 
 | #   | Name                                             | Challenge                                                                                   | Solution                                                                               | Difficulty | Status    |
