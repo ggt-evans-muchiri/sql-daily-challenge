@@ -4,6 +4,14 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 17-12-2026
+
+| #   | Name                                | Challenge                                                                         | Solution                                                                  | Difficulty | Status    |
+| --- | ----------------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ---------- | --------- |
+| 97  | Rising Temperature                  | [LeetCode](https://leetcode.com/problems/rising-temperature/)                     | [Solution](17-12-2026/1-Rising-temperature%5BEASY%5D.md)                  | Easy       | Completed |
+| 98  | Average Time of Process per Machine | [LeetCode](https://leetcode.com/problems/average-time-of-process-per-machine/)    | [Solution](17-12-2026/2-Average-time-of-process-per-machine%5BEASY%5D.md) | Easy       | Completed |
+| 99  | Employee Bonus                      | [LeetCode](https://leetcode.com/problems/employee-bonus/)                         | [Solution](17-12-2026/3-Employee-bonus%5BEASY%5D.md)                      | Easy       | Completed |
+
 ### 16-12-2026
 
 | #   | Name                                         | Challenge                                                                                  | Solution                                                                                | Difficulty | Status    |
