@@ -4,6 +4,13 @@ This repository is for documenting my daily SQL practice. Each day I solve a few
 
 ## Summary
 
+### 18-12-2026
+
+| #   | Name                | Challenge                                                          | Solution                                                  | Difficulty | Status    |
+| --- | ------------------- | ------------------------------------------------------------------ | --------------------------------------------------------- | ---------- | --------- |
+| 100 | Not Boring Movies   | [LeetCode](https://leetcode.com/problems/not-boring-movies/)       | [Solution](18-12-2026/1-Not-boring-movies%5BEASY%5D.md)   | Easy       | Completed |
+| 101 | Project Employees I | [LeetCode](https://leetcode.com/problems/project-employees-i/)     | [Solution](18-12-2026/2-Project-employees-i%5BEASY%5D.md) | Easy       | Completed |
+
 ### 17-12-2026
 
 | #   | Name                                | Challenge                                                                         | Solution                                                                  | Difficulty | Status    |
